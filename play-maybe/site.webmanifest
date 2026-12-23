@@ -1,0 +1,31 @@
+{
+  "name": "Play Maybe",
+  "short_name": "Play Maybe",
+  "description": "Oyun fikrini bir cümleyle başlat, ekibinle dallanan bir hikâyeye çevir, tarayıcıda oyna ve iş planına dök.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f2f4",
+  "theme_color": "#f1f2f4",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": [
+    "games",
+    "productivity",
+    "education"
+  ],
+  "id": "./"
+}
